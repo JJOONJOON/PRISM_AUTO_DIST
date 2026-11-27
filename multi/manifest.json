@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.1",
-  "url": "multi/bundle/2.50.1.bin",
-  "sha256": "82087139a2600209e93d8392bcad586c36847ecad610ee313ffa939f9e99a283",
-  "size": 340569,
-  "notice": "좌표 기록 전 자동 로그아웃이 안 되면 직접 로그아웃 후 자동으로 이어서 기록, 실패 원인 기록",
-  "released_at": "2026-11-27 17:52:51",
+  "version": "2.50.2",
+  "url": "multi/bundle/2.50.2.bin",
+  "sha256": "6de606eae408adba0e34c99a5d06782ed0648c7f1c69646c9a45679931f709e5",
+  "size": 342461,
+  "notice": "슬롯 추가·수정 창 버튼 복구, 빈 창 제목 좌표 자동 로그인 대응, 관리 창 종료 시 슬롯 작업 같이 종료, 슬롯 1 방송 중에도 다른 슬롯에서 좌표 기록",
+  "released_at": "2026-11-27 20:00:22",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
