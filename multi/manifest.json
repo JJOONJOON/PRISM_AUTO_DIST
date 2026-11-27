@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.0",
-  "url": "multi/bundle/2.50.0.bin",
-  "sha256": "cc6284681f90fc76bce9b17ccd7b115c57c7715fbc12f5bc45b6a2744c329cce",
-  "size": 340076,
-  "notice": "다중 송출판 첫 배포 — 전체 중지 버튼, 슬롯별 창·입력 분리, 플레이어 제목 [방송N]",
-  "released_at": "2026-11-27 12:26:39",
+  "version": "2.50.1",
+  "url": "multi/bundle/2.50.1.bin",
+  "sha256": "82087139a2600209e93d8392bcad586c36847ecad610ee313ffa939f9e99a283",
+  "size": 340569,
+  "notice": "좌표 기록 전 자동 로그아웃이 안 되면 직접 로그아웃 후 자동으로 이어서 기록, 실패 원인 기록",
+  "released_at": "2026-11-27 17:52:51",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
