@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.5",
-  "url": "multi/bundle/2.50.5.bin",
-  "sha256": "64293a40f6db50eabe2cbc99141eef8ea05a1719ca2343fc0c9b3bccc19081e4",
-  "size": 353204,
-  "notice": "슬롯 2·3 PRISM 이 '설치 안 됨·꺼짐' 으로 바뀌던 문제 수정(앱 가상화 폴더까지 찾음). 모든 슬롯 소리 점검: 데스크탑·마이크 끔, 그 슬롯 플레이어 윈도우 캡처 소리만 켬 — 어긋나면 카드 '할 일' 에 표시",
-  "released_at": "2026-12-01 18:12:58",
+  "version": "2.50.6",
+  "url": "multi/bundle/2.50.6.bin",
+  "sha256": "8efb68a009b9a17d0bad5c3dd7eab6637f6b813a66db8e8717e530a195d440cf",
+  "size": 362505,
+  "notice": "시작하면 방송 전에 PRISM 켜기·소리·캡처 자동 맞춤(윈도우 캡처로 그 슬롯 플레이어만, 데스크탑·마이크 끔), 플레이어 [방송N] 즉시 표시(슬롯1 포함), 영상 폴더 영상을 플레이어에 직접 넣고 개수·재생 확인 후 대기. 슬롯 설정에 자동 등록 방식(130분 간격/정한 시각만/안 함). ※ 송출자는 PRISM 에서 '속속톡 플레이어' 화면 자르기·비율만 맞춰 주세요",
+  "released_at": "2026-12-01 21:22:22",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
