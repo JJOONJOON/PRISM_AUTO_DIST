@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.2",
-  "url": "multi/bundle/2.50.2.bin",
-  "sha256": "6de606eae408adba0e34c99a5d06782ed0648c7f1c69646c9a45679931f709e5",
-  "size": 342461,
-  "notice": "슬롯 추가·수정 창 버튼 복구, 빈 창 제목 좌표 자동 로그인 대응, 관리 창 종료 시 슬롯 작업 같이 종료, 슬롯 1 방송 중에도 다른 슬롯에서 좌표 기록",
-  "released_at": "2026-11-27 20:00:22",
+  "version": "2.50.3",
+  "url": "multi/bundle/2.50.3.bin",
+  "sha256": "0ceb5e3d84824c467072d0ec2ade33d274dbe156f90bb0577b14682d5d2b1672",
+  "size": 350347,
+  "notice": "PRISM 켜져 있는데 꺼짐 오판·중복 실행 수정, 플레이어 제목 [방송N] 반복 수정, 자동등록 거짓 성공 방지·실패 건 건너뛰기, 실행 중 새 예약 반영, 오늘 남은 시간 등록, 슬롯별 '영상 폴더' 설정 추가(꼭 지정), 카드에 PRISM 점검(채널·소스·데스크탑 오디오). ※ 크롬을 볼륨 믹서에서 음소거하지 마세요 — PRISM 에 소리가 안 들어갑니다",
+  "released_at": "2026-12-01 16:08:04",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
