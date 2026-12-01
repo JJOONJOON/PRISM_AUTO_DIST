@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.4",
-  "url": "multi/bundle/2.50.4.bin",
-  "sha256": "2ed90d41b2bf665927709d111772f7c887c3b51aed57dcbacef092273ff3c1e3",
-  "size": 351280,
-  "notice": "다시 켜도 기존 설정 그대로 — 영상 폴더는 비어 있으면 크롬이 마지막에 연 폴더로 자동 채움(슬롯끼리 같으면 카드에 입력 요청). 다시 켰을 때 방송 중이면 그 방송은 두고 다음 방송부터 준비, 라이브보드·속속톡 유지",
-  "released_at": "2026-12-01 17:11:24",
+  "version": "2.50.5",
+  "url": "multi/bundle/2.50.5.bin",
+  "sha256": "64293a40f6db50eabe2cbc99141eef8ea05a1719ca2343fc0c9b3bccc19081e4",
+  "size": 353204,
+  "notice": "슬롯 2·3 PRISM 이 '설치 안 됨·꺼짐' 으로 바뀌던 문제 수정(앱 가상화 폴더까지 찾음). 모든 슬롯 소리 점검: 데스크탑·마이크 끔, 그 슬롯 플레이어 윈도우 캡처 소리만 켬 — 어긋나면 카드 '할 일' 에 표시",
+  "released_at": "2026-12-01 18:12:58",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
