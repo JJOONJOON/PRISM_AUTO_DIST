@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.13",
-  "url": "multi/bundle/2.50.13.bin",
-  "sha256": "3a3b12d140d0e05c9dff3d34755b2d7213f327d3d81a5deb2a085186e4720fb7",
-  "size": 373641,
-  "notice": "켜자마자 꺼져 롤백되던 문제 — 뒤 점검 20초 뒤·하나씩·COM 초기화, 죽으면 multi_crash.log",
-  "released_at": "2026-12-03 19:08:04",
+  "version": "2.50.14",
+  "url": "multi/bundle/2.50.14.bin",
+  "sha256": "f5f3ee72a552af8a26ebddd36e5ec56c5d396e885e97fc5d26ffcc42d74380c0",
+  "size": 374800,
+  "notice": "큰 영상 재생 대기(60초)·열기창 재시도 안 함, 슬롯1 삭제 가능·슬롯 없으면 등록 안내, PRISM 장면은 플레이어 윈도우 캡처만",
+  "released_at": "2026-12-03 19:36:16",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
