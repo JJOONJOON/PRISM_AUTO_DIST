@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.14",
-  "url": "multi/bundle/2.50.14.bin",
-  "sha256": "f5f3ee72a552af8a26ebddd36e5ec56c5d396e885e97fc5d26ffcc42d74380c0",
-  "size": 374800,
-  "notice": "큰 영상 재생 대기(60초)·열기창 재시도 안 함, 슬롯1 삭제 가능·슬롯 없으면 등록 안내, PRISM 장면은 플레이어 윈도우 캡처만",
-  "released_at": "2026-12-03 19:36:16",
+  "version": "2.50.15",
+  "url": "multi/bundle/2.50.15.bin",
+  "sha256": "4aa3d81fecfe807eeb8e71175ecbe8f54cc443828792b639caf4a8e01e354e04",
+  "size": 375822,
+  "notice": "윈도우 캡처를 실제 플레이어 창 제목으로 맞춤, 영상 폴더 없으면 시작 때 폴더 고르기",
+  "released_at": "2026-12-03 20:09:54",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
