@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.9",
-  "url": "multi/bundle/2.50.9.bin",
-  "sha256": "22943f6a72b2e41dd833c8a376566e3e6dc2c6c4573939324f7c188b7fa3d1fb",
-  "size": 369249,
-  "notice": "업데이트 롤백 방지, 기존 창 재사용·새로 띄우면 캡처 위치 조정 요청, 스토어 일치 확인, 슬롯 동시조작 오류 재시도",
-  "released_at": "2026-12-03 17:27:40",
+  "version": "2.50.10",
+  "url": "multi/bundle/2.50.10.bin",
+  "sha256": "201f4b4029cbf975b38792c7e5fb0b76c86ebd15ce7f8ecdc1595321052be960",
+  "size": 370472,
+  "notice": "슬롯 크롬 재사용(포트 질문 없음), 실행 중 표시, 켜자마자 슬롯 상태 점검, 첫 세팅 시 플레이어·영상·캡처 넣고 자르기만 요청",
+  "released_at": "2026-12-03 17:40:35",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
