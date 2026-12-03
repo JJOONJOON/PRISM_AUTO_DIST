@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.15",
-  "url": "multi/bundle/2.50.15.bin",
-  "sha256": "4aa3d81fecfe807eeb8e71175ecbe8f54cc443828792b639caf4a8e01e354e04",
-  "size": 375822,
-  "notice": "윈도우 캡처를 실제 플레이어 창 제목으로 맞춤, 영상 폴더 없으면 시작 때 폴더 고르기",
-  "released_at": "2026-12-03 20:09:54",
+  "version": "2.50.16",
+  "url": "multi/bundle/2.50.16.bin",
+  "sha256": "a4f3b39fe1e7ea93cadae70f8350cb2df10775933c0a446fd7f83c4e5406f6ac",
+  "size": 383311,
+  "notice": "v2.50.16 방송 중 작업창 분리·로그인 전 탭 정리·중단 작업 이어하기·다음 방송 4분 전 전환·PRISM 로그인창 감지·같은 계정 경고·특가 예약 루프 수정·보안(S2/S3)",
+  "released_at": "2026-12-03 23:24:08",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
