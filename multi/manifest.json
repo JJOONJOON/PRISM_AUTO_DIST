@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.11",
-  "url": "multi/bundle/2.50.11.bin",
-  "sha256": "96d4dad2fbf214fd44f0b88ccd696dc2a5747af34a3c2c3d627416a6f6273368",
-  "size": 371586,
-  "notice": "방송 중 재시작 시 라이브보드 그대로 유지(목록은 별도 창), 로그인 판정 수정, 포트 표시 수정",
-  "released_at": "2026-12-03 18:13:19",
+  "version": "2.50.12",
+  "url": "multi/bundle/2.50.12.bin",
+  "sha256": "de143b60114b9873e760f55fc1f1a7d7af596e82fe4f2e08a52a87b3d16f5715",
+  "size": 372884,
+  "notice": "켜자마자 마음대로 띄우지 않음 — 떠 있는 PRISM·크롬·플레이어를 슬롯에 맞춰 보여주기만",
+  "released_at": "2026-12-03 18:22:12",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
