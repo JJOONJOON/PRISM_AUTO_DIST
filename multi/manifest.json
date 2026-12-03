@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.10",
-  "url": "multi/bundle/2.50.10.bin",
-  "sha256": "201f4b4029cbf975b38792c7e5fb0b76c86ebd15ce7f8ecdc1595321052be960",
-  "size": 370472,
-  "notice": "슬롯 크롬 재사용(포트 질문 없음), 실행 중 표시, 켜자마자 슬롯 상태 점검, 첫 세팅 시 플레이어·영상·캡처 넣고 자르기만 요청",
-  "released_at": "2026-12-03 17:40:35",
+  "version": "2.50.11",
+  "url": "multi/bundle/2.50.11.bin",
+  "sha256": "96d4dad2fbf214fd44f0b88ccd696dc2a5747af34a3c2c3d627416a6f6273368",
+  "size": 371586,
+  "notice": "방송 중 재시작 시 라이브보드 그대로 유지(목록은 별도 창), 로그인 판정 수정, 포트 표시 수정",
+  "released_at": "2026-12-03 18:13:19",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
