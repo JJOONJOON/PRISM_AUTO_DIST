@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.8",
-  "url": "multi/bundle/2.50.8.bin",
-  "sha256": "5c77daee80144e01fcc0b38038e42878426b6c64617303f644ce145ff21e3b79",
-  "size": 366985,
-  "notice": "원격 로그를 공유 드라이브 Lion_LC/PRISM_AUTO_원격 한 곳에 모음",
-  "released_at": "2026-12-01 23:19:14",
+  "version": "2.50.9",
+  "url": "multi/bundle/2.50.9.bin",
+  "sha256": "22943f6a72b2e41dd833c8a376566e3e6dc2c6c4573939324f7c188b7fa3d1fb",
+  "size": 369249,
+  "notice": "업데이트 롤백 방지, 기존 창 재사용·새로 띄우면 캡처 위치 조정 요청, 스토어 일치 확인, 슬롯 동시조작 오류 재시도",
+  "released_at": "2026-12-03 17:27:40",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
