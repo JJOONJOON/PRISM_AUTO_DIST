@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.16",
-  "url": "multi/bundle/2.50.16.bin",
-  "sha256": "a4f3b39fe1e7ea93cadae70f8350cb2df10775933c0a446fd7f83c4e5406f6ac",
-  "size": 383311,
-  "notice": "v2.50.16 방송 중 작업창 분리·로그인 전 탭 정리·중단 작업 이어하기·다음 방송 4분 전 전환·PRISM 로그인창 감지·같은 계정 경고·특가 예약 루프 수정·보안(S2/S3)",
-  "released_at": "2026-12-03 23:24:08",
+  "version": "2.50.17",
+  "url": "multi/bundle/2.50.17.bin",
+  "sha256": "7a60e73b37e4cc921d45d20418fb06725b5cf56954423b9762511911f7631f52",
+  "size": 387534,
+  "notice": "v2.50.17 카드 한눈에(정상/문제·단계 줄 10초 갱신), 지금 할 일 안내판, 좌표 기록 직후 1회 검증, 켤 때 로그인 풀린 슬롯만 1회 확인, 설정 즉시 반영/재시작 안내",
+  "released_at": "2026-12-03 23:44:16",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
