@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.17",
-  "url": "multi/bundle/2.50.17.bin",
-  "sha256": "7a60e73b37e4cc921d45d20418fb06725b5cf56954423b9762511911f7631f52",
-  "size": 387534,
-  "notice": "v2.50.17 카드 한눈에(정상/문제·단계 줄 10초 갱신), 지금 할 일 안내판, 좌표 기록 직후 1회 검증, 켤 때 로그인 풀린 슬롯만 1회 확인, 설정 즉시 반영/재시작 안내",
-  "released_at": "2026-12-03 23:44:16",
+  "version": "2.50.18",
+  "url": "multi/bundle/2.50.18.bin",
+  "sha256": "4b1660ed2c2c009a699bcedcfcf8a0fac5ee3acb6e153ed08d7eca6558945a84",
+  "size": 389216,
+  "notice": "v2.50.18 PRISM 6.0.5 '방송 중단' 앞 방송 종료 인식(연쇄 지연 원인), PRISM 로그인 즉시 감지·수동시작 반복 중단, 재생 판정(재생시간 증가), 원격 run 오늘 방송 우선, 플레이어 탭 앞으로, 원격 stop",
+  "released_at": "2026-12-07 20:24:51",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
