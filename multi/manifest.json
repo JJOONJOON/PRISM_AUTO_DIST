@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.20",
-  "url": "multi/bundle/2.50.20.bin",
-  "sha256": "76c6991752c5d152058adde856551ab309aa508561d0df0725e46036d893affc",
-  "size": 390991,
-  "notice": "자동복구 중단 뒤 방송 발화 로그인 막음, 로그아웃 중 자동등록 즉시 중단, 크롬 가림 절전 끄기 옵션, 원격 start",
-  "released_at": "2026-12-08 21:02:00",
+  "version": "2.50.21",
+  "url": "multi/bundle/2.50.21.bin",
+  "sha256": "9b4292a509ae7402b66ee8233eaeed03ce10e8ee31c6004f9bd1de5d369f80ef",
+  "size": 391532,
+  "notice": "송출 중 슬롯 좌표 기록 막기, 자정 넘는 특가 재적용 시 화면 기본 날짜 사용",
+  "released_at": "2026-12-10 10:10:42",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
