@@ -1,11 +1,11 @@
 {
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw==",
-  "version": "2.50.21",
-  "url": "multi/bundle/2.50.21.bin",
-  "sha256": "9b4292a509ae7402b66ee8233eaeed03ce10e8ee31c6004f9bd1de5d369f80ef",
-  "size": 391532,
-  "notice": "송출 중 슬롯 좌표 기록 막기, 자정 넘는 특가 재적용 시 화면 기본 날짜 사용",
-  "released_at": "2026-12-10 10:10:42",
+  "version": "2.50.22",
+  "url": "multi/bundle/2.50.22.bin",
+  "sha256": "e2b0041b732ca63bcb3b3149820e2ea0278fba7bf77b360cbb4a22df84799848",
+  "size": 393784,
+  "notice": "사람이 켠 방송은 끄지 않음(다음 예약 4분 전 전환은 유지), 방송 종료 버튼 찾기 보강",
+  "released_at": "2026-12-14 18:02:23",
   "block_below": "0.0.0",
   "min_launcher": "1.4.0"
 }
