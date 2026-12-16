@@ -1,10 +1,10 @@
 {
-  "version": "2.48.9",
-  "url": "bundle/2.48.9.bin",
-  "sha256": "bcc22581f793458290c8c65bae8f0e5cf59e8e908daf8f5d251f3a26ae9d987f",
-  "size": 290764,
-  "notice": "라이브 목록: 예정 방송 마지막 페이지+2 까지 확인",
-  "released_at": "2026-12-16 20:48:05",
+  "version": "2.48.10",
+  "url": "bundle/2.48.10.bin",
+  "sha256": "eb2e3f9928cf92575d9a2193dc04b2f5528f9d3337e89ca3ac96074fdc020085",
+  "size": 291100,
+  "notice": "라이브 목록 반복 페이지 감지, 상한 15",
+  "released_at": "2026-12-16 22:01:57",
   "block_below": "0.0.0",
   "min_launcher": "1.0.0",
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw=="
