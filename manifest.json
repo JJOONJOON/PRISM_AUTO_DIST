@@ -1,10 +1,10 @@
 {
-  "version": "2.48.10",
-  "url": "bundle/2.48.10.bin",
-  "sha256": "eb2e3f9928cf92575d9a2193dc04b2f5528f9d3337e89ca3ac96074fdc020085",
-  "size": 291100,
-  "notice": "라이브 목록 반복 페이지 감지, 상한 15",
-  "released_at": "2026-12-16 22:01:57",
+  "version": "2.48.11",
+  "url": "bundle/2.48.11.bin",
+  "sha256": "a2a882e7e5388c6b7b7726e1df4d617deb24fc40635765704a01e7a9e196a589",
+  "size": 292746,
+  "notice": "스토어 선택 iframe 대응, 대기 페이지+5",
+  "released_at": "2026-12-17 10:35:52",
   "block_below": "0.0.0",
   "min_launcher": "1.0.0",
   "telemetry_url": "enc:UEFCTkQB8lW0vcZvXmf+RRXKlWjKbh4qcGF6vB/r0EF5uviF0RmjIi6wO9e3V/5XPSmKSqokfPHenvECJ/aRcvUEtqvoKkLcXWCsChIWJlom2KyoY+r7ykc7WHxnRW1ZprmvKeMD6pg2FexuS51/Pt3S8RTSr9K+92GJXY2OEPqBr1hwofSSNvyfQAQ9FN91OMneRc2qI5FfmhEWR7qrwCbW8wTPq+Rcpt5cqSjjWw=="
